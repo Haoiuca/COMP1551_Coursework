@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <!-- Also runs on a newer .NET (e.g. .NET 10) when .NET 8 is not installed. -->
+    <RollForward>Major</RollForward>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FestivalOps.WindowsForm</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Reuses the Models, Services (business layer) and Repositories (data access layer). -->
+    <ProjectReference Include="..\FestivalOps\FestivalOps.csproj" />
+  </ItemGroup>
+
+</Project>

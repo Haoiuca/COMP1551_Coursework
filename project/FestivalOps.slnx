@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FestivalOps/FestivalOps.csproj" />
+  <Project Path="FestivalOps.WindowsForm/FestivalOps.WindowsForm.csproj" />
+</Solution>
